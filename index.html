@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18065104449"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X6T5QTHPQG"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -528,5 +528,25 @@ c.innerHTML='<h3>'+p.n+'<i>'+p.l+'</i></h3><dt>Height</dt><dd>'+p.h+'</dd><dt>Fl
 new MutationObserver(draw).observe(sec,{attributes:true,attributeFilter:['data-lit']});draw();})();
 </script>
 <script>(()=>{const u=document.querySelector('.understory img'),d=document.getElementById('drifts'),dg=d.querySelector('.drift-bg:not(.drift-hi)');const FADE='linear-gradient(to bottom,transparent 0%,#000 38%,#000 62%,transparent 100%),linear-gradient(to right,transparent 0%,#000 14%,#000 86%,transparent 100%)';const ease=x=>x*x*(3-2*x);const tt=()=>{const r=d.getBoundingClientRect();return ease(Math.min(1,Math.max(0,(innerHeight*1.05-r.top)/(innerHeight*1.1))))};const setM=m=>{u.style.webkitMaskImage=m;u.style.maskImage=m;u.style.webkitMaskComposite=m.split('gradient(').length>3?'source-in, source-in':'source-in';u.style.maskComposite='intersect'};let cur=null,raf=0;const draw=t=>{const w=(2.2*(1-t)).toFixed(3);const e=(Math.min(3,2.2*(1-t)+1)).toFixed(3);setM(FADE+',repeating-linear-gradient(to bottom,#000 0px,#000 '+w+'px,transparent '+e+'px,transparent 3px)');u.style.opacity=(.9*(1-Math.pow(t,1.6))).toFixed(4);dg.style.opacity=(.1+.9*t).toFixed(4)};const tick=()=>{const g=tt();cur=cur==null?g:cur+(g-cur)*.09;draw(cur);if(Math.abs(g-cur)>.0008){raf=requestAnimationFrame(tick)}else{cur=g;draw(g);raf=0}};const f=()=>{if(!raf)raf=requestAnimationFrame(tick)};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script>
+<script>
+(()=>{if(typeof gtag!=='function')return;
+const ev=(n,p)=>gtag('event',n,p||{});
+document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a)return;
+  const h=a.getAttribute('href')||'';const where=a.closest('header')?'top_bar':(a.closest('section')||{}).id||'page';
+  if(h.startsWith('tel:'))ev('phone_click',{link_location:where});
+  else if(h.startsWith('mailto:'))ev('email_click',{link_location:where});
+  else if(a.classList.contains('cta'))ev('book_visit_click',{link_location:where});
+  else if(h.startsWith('#')&&a.closest('header'))ev('nav_click',{target_section:h.slice(1)});
+  else if(a.classList.contains('dw'))ev('plant_view',{plant:a.dataset.d});
+});
+const seen=new Set();const io=new IntersectionObserver(es=>es.forEach(x=>{const id=x.target.id;if(x.isIntersecting&&id&&!seen.has(id)){seen.add(id);ev('section_view',{section:id})}}),{threshold:.4});
+document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
+const lot=document.getElementById('lot'),hard=document.getElementById('hard');let t=null,used=false;
+const calc=()=>{clearTimeout(t);t=setTimeout(()=>{ev('fee_calculator_use',{hard_surface:hard.options[hard.selectedIndex].text,lot_sqft:parseInt((lot.value||'').replace(/\D/g,''))||0,first_use:!used});used=true},1200)};
+if(lot&&hard){lot.addEventListener('input',calc);hard.addEventListener('change',calc)}
+const lf=document.getElementById('lf');if(lf){let st=false;lf.addEventListener('focusin',()=>{if(!st){st=true;ev('form_start',{form_id:'site_assessment'})}});
+  const er=document.getElementById('ferror');if(er)new MutationObserver(()=>{if(er.style.display==='block')ev('form_error',{form_id:'site_assessment'})}).observe(er,{attributes:true,attributeFilter:['style']})}
+})();
+</script>
 </body>
 </html>
