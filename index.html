@@ -85,7 +85,7 @@ caption{text-align:left;font-size:15px;font-weight:650;color:var(--ink);padding-
 th,td{padding:11px 0;border-bottom:1px solid var(--rule);text-align:left;font-weight:500}
 thead th{font-size:14px;color:var(--ink-3);border-bottom:1.5px solid var(--ink)}
 .n{text-align:right;font-variant-numeric:tabular-nums}
-.pcard{margin-top:26px;max-width:26em;padding:16px 18px;border:1px solid var(--rule);border-left:3px solid var(--pc,#b7c79b);background:rgba(11,12,10,.78);font-size:15px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;transition:opacity .4s ease}
+.pcard{margin-top:26px;max-width:26em;padding:16px 18px;border:1px solid var(--rule);background:rgba(11,12,10,.78);font-size:15px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;transition:opacity .4s ease}
 .pcard[hidden]{display:grid;opacity:0;visibility:hidden}
 .pcard h3{grid-column:1/-1;font-family:'Archivo',sans-serif;font-size:18px;font-weight:700;margin:0 0 4px;color:var(--ink)}
 .pcard h3 i{font-weight:400;color:var(--ink-3);font-family:'Source Serif 4',serif;font-size:15px;margin-left:6px}
@@ -189,7 +189,7 @@ details p{color:var(--ink-2);margin-top:10px;max-width:36em}
 @media (prefers-reduced-motion:reduce){.drift-bg{transition:none}}
 .drifts::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--drift-shade) 0%,var(--drift-shade) 30%,transparent 62%);pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px);mask-image:linear-gradient(to bottom,transparent 0,#000 220px)}
 .drift-copy{position:relative;z-index:1;padding-top:120px;padding-bottom:120px}
-.drift-copy h2{font-size:clamp(40px,5.2vw,72px);line-height:.95;font-weight:800;letter-spacing:-.025em;max-width:9em;overflow-wrap:break-word;min-width:0}
+.drift-copy h2{font-size:clamp(22px,2.4vw,32px);line-height:1.05;font-weight:800;letter-spacing:.06em;text-transform:uppercase;max-width:none;overflow-wrap:break-word;min-width:0}
 .drift-copy p{color:var(--ink);max-width:26em;margin-top:22px;text-shadow:0 1px 2px var(--ground),0 0 14px var(--ground)}
 .drift-copy h2{text-shadow:0 1px 2px var(--ground),0 0 18px var(--ground)}
 .case{background:var(--band);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:104px 0 112px}
@@ -254,6 +254,7 @@ footer .credit{flex-basis:100%;font-family:'Source Serif 4',serif;font-size:14px
 .hero-photo figcaption{font-size:14px;color:var(--ink-2);background:rgba(11,12,10,.7);padding:8px 10px;margin-top:10px}
 .case-head{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:end}
 .case .lede{color:var(--ink-2);font-size:20px;max-width:34em}
+.stay{margin-top:56px;max-width:34em}.stay p{color:var(--ink-2);font-size:20px}
 .facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;column-gap:56px;row-gap:16px;margin:48px 0 0;padding:20px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .facts dt{font-family:'Archivo',sans-serif;font-stretch:88%;font-size:14px;font-weight:650;color:var(--ink-3)}
 .facts dd{margin:2px 0 0;font-size:17px;color:var(--ink);max-width:15em}
@@ -341,7 +342,7 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
   <img class="drift-bg drift-hi" data-d="aster" src="drift-aster.png" alt="">
   <img class="drift-bg drift-hi" data-d="yarrow" src="drift-yarrow.png" alt="">
   <div class="wrap drift-copy">
-    <h2>We plant in drifts.</h2>
+    <h2>We plant in drifts</h2>
     <p>We plant the way Piet Oudolf does. He designed the planting on New York's High Line. Each species goes in as a broad sweep that runs into the next one, the way plants spread across a meadow.</p>
     <p>In a rain garden, we design for efficient sheet flow, which settles stormwater on its way out of your watershed. We recommend creative solutions for each portion of your drainage path: <button type="button" class="dw" data-d="sedge">sedges</button> go in the wet bottom, <button type="button" class="dw" data-d="aster">aster</button> on the slopes, and <button type="button" class="dw" data-d="yarrow">Oregon sunshine</button> on the drier areas.</p>
     <dl class="pcard" id="pcard" aria-live="polite" hidden></dl>
@@ -352,14 +353,8 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
   <div class="wrap">
     <div class="case-head">
       <h2>Our first project</h2>
-      <p class="lede">This backyard in Port Orchard falls about 3 feet from the shed to the house. Rain off the shed pad ran down the lawn and onto the patio. We dug a channel along that line, filled it with crushed rock and cobble, and ended it in a rain garden at the low end of the yard.</p>
+      <p class="lede">In this Port Orchard backyard, every time it rained, water came off the shed pad, ran down the lawn and pooled on the patio. The yard drops about three feet from the shed to the house, so the water had nowhere else to go. We dug a trench along the path it was already taking, filled it with crushed rock and river cobble, and sent it into a rain garden at the bottom of the yard.</p>
     </div>
-    <dl class="facts">
-      <div><dt>Site</dt><dd>Backyard, about 70 by 100 feet</dd></div>
-      <div><dt>Fall</dt><dd>About 3 feet from the shed to the house</dd></div>
-      <div><dt>Built</dt><dd>A cobble channel and a clay-bottomed rain garden</dd></div>
-      <div><dt>Planted</dt><dd>22 native plants of 11 kinds, fall 2026</dd></div>
-    </dl>
 
     <div class="build">
       <figure class="b1"><img src="clamshack-dig.jpg" alt="A trench dug in the lawn beside the concrete steps below the shed" loading="lazy"><figcaption><b>1.</b> We dug the channel down the shady side of the steps, along the line the water already took.</figcaption></figure>
@@ -367,6 +362,11 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
       <figure class="b3"><img src="clamshack-cobble.jpg" alt="River cobble set along the top of the channel beside the steps" loading="lazy"><figcaption><b>3.</b> River cobble on top slows the water down and gives the channel a finished edge.</figcaption></figure>
       <figure class="b4"><img src="clamshack-bowl-lined.jpg" alt="The rain garden basin lined with fabric and filled with rock at the low end of the yard, with the house behind" loading="lazy"><figcaption><b>4.</b> At the low end the channel empties into the rain garden. A puddled clay base holds a shallow pool after a storm.</figcaption></figure>
       <figure class="b5"><img src="clamshack-bowl.jpg" alt="The rain garden end of the yard, which connects to drainage underneath the yard" loading="lazy"><figcaption><b>5.</b> The rain garden end, which connects to drainage underneath the yard. The rim gets slough sedge, camas and coastal strawberry.</figcaption></figure>
+    </div>
+
+    <div class="stay">
+      <h3>Stay tuned</h3>
+      <p>We will show final pictures once the kinnikinnick, camas, Oregon strawberry, yarrow, and many more flourish!</p>
     </div>
 
   </div>
@@ -381,21 +381,21 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
     </div>
     <div>
       <table>
-        <caption>SPU drainage rates for 2026</caption>
+        <caption>SPU drainage rates for 2027</caption>
         <thead><tr><th>Share of the lot that is hard surface</th><th class="n">Per 1,000 sq ft a year</th></tr></thead>
         <tbody>
-          <tr><td>86 to 100%</td><td class="n">$232.15</td></tr>
-          <tr><td>66 to 85%</td><td class="n">$192.45</td></tr>
-          <tr><td>51 to 65%</td><td class="n">$152.60</td></tr>
-          <tr><td>36 to 50%</td><td class="n">$129.37</td></tr>
-          <tr><td>21 to 35%</td><td class="n">$97.01</td></tr>
+          <tr><td>85 to 100%</td><td class="n">$243.84</td></tr>
+          <tr><td>65 to 84%</td><td class="n">$202.15</td></tr>
+          <tr><td>51 to 64%</td><td class="n">$166.88</td></tr>
+          <tr><td>36 to 50%</td><td class="n">$135.89</td></tr>
+          <tr><td>21 to 35%</td><td class="n">$101.90</td></tr>
         </tbody>
       </table>
       <form class="calc" id="calc" onsubmit="return false" aria-label="Drainage fee calculator">
         <div class="row">
           <div><label for="lot">Lot size in square feet</label><input id="lot" type="text" inputmode="numeric" value="43,560" autocomplete="off"></div>
           <div><label for="hard">Share that is hard surface</label><select id="hard">
-            <option value="232.15">86 to 100%</option><option value="192.45">66 to 85%</option><option value="152.60">51 to 65%</option><option value="129.37">36 to 50%</option><option value="97.01">21 to 35%</option>
+            <option value="243.84">85 to 100%</option><option value="202.15">65 to 84%</option><option value="166.88">51 to 64%</option><option value="135.89">36 to 50%</option><option value="101.90">21 to 35%</option>
           </select></div>
         </div>
         <p class="out" id="calcOut" aria-live="polite"></p>
@@ -411,8 +411,8 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
     <ol>
       <li><span><b>We come and look at the site,</b> ideally while it is raining, so we can see where the water actually goes.</span></li>
       <li><span><b>We draw the plan</b> with the grading, the plants and a fixed price.</span></li>
-      <li><span><b>A licensed, insured crew builds it,</b> and we check the work before we call it done.</span></li>
-      <li><span><b>For commercial sites, we file the drainage fee credit</b> with SPU.</span></li>
+      <li><span><b>A licensed, insured crew builds it.</b></span></li>
+      <li><span><b>For commercial sites, we file the drainage fee credit</b> with SPU. We know the team handling this so the process is smooth.</span></li>
     </ol>
   </div>
 </section>
@@ -420,7 +420,7 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
 <section class="contact" id="contact">
   <div class="wrap grid">
     <div>
-      <h2>Ask for a site visit.</h2>
+      <h2>Book a site visit</h2>
       <p class="direct">Tell us about the property and what the water is doing, and we will get back to you within a day. You can also call or email.<br>
       <a href="tel:+12062037645">(206) 203-7645</a><br>
       <a href="mailto:jack@swale.bio" style="font-size:20px">jack@swale.bio</a></p>
@@ -449,7 +449,6 @@ table.sched tfoot td{color:var(--ink);font-weight:600;border-bottom:none}
 
 <footer>
   <div class="wrap">
-    <span>Swale, Lake City, Seattle</span>
     <span>Washington contractor SWALE**740P1</span>
   </div>
 </footer>
@@ -518,7 +517,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserve
 (()=>{const lot=document.getElementById('lot'),hard=document.getElementById('hard'),out=document.getElementById('calcOut');if(!lot)return;
 const money=n=>'$'+Math.round(n).toLocaleString('en-US');
 const run=()=>{const sf=parseFloat(String(lot.value).replace(/[^0-9.]/g,''));if(!sf){out.innerHTML='Enter the lot size to see the fee.';return}
-const fee=sf/1000*parseFloat(hard.value);out.innerHTML='At 2026 rates this lot pays <strong>'+money(fee)+' a year</strong>. A 50% credit would save up to <strong>'+money(fee/2)+' a year</strong>.'};
+const fee=sf/1000*parseFloat(hard.value);out.innerHTML='At 2027 rates this lot pays <strong>'+money(fee)+' a year</strong>. A 50% credit would save up to <strong>'+money(fee/2)+' a year</strong>.'};
 lot.addEventListener('input',run);hard.addEventListener('change',run);run();})();
 (()=>{const c=document.getElementById('pcard'),sec=document.getElementById('drifts');if(!c||!sec)return;
 const P={sedge:{n:'Slough sedge',l:'Carex obnupta',h:'2 to 4 feet',f:'Brown flower spikes, April to July',w:'Takes seasonal flooding',c:'#b7c79b'},
